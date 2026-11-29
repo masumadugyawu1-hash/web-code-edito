@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: web-code-editor
-    runtime: static
-    buildCommand: npm install && npm run build
-    staticPublishPath: ./dist
